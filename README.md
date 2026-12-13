@@ -15,6 +15,8 @@ Everything follows a strict, self-describing scheme so scripts and humans can pa
 
 Products: `desktop`, `server`, `mobile` (added when they exist — we ship software, not promises).
 
+> **Versioning note:** OpsLane Desktop versions independently from the legacy web-app changelog lineage (v8/v9). The desktop app's version is whatever `tauri.conf.json` says — currently 1.x.
+
 ## Products
 
 ### OpsLane Desktop
